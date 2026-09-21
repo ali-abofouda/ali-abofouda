@@ -11,7 +11,7 @@
 
 <a href="https://www.linkedin.com/in/ali-ashraf-8b619b22a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://twitter.com/justAliaAhraf"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="views"/>
+<img src="https://komarev.com/ghpvc/?username=ali-abofouda&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="views"/>
 
 </div>
 
@@ -67,20 +67,20 @@
 
 | Project | Description |
 |---|---|
-| 🏥 **[Hakeem.ai](https://github.com/YOUR_USERNAME/REPO_NAME)** | Arabic medical pre-diagnosis & booking platform (graduation project) |
-| 🥗 **[FitPlan AI](https://github.com/YOUR_USERNAME/REPO_NAME)** | SaaS that generates Arabic nutrition & fitness plans |
+| 🏥 **Hakeem.ai** | Arabic medical pre-diagnosis & booking platform (graduation project) |
+| 🥗 **FitPlan AI** | SaaS that generates Arabic nutrition & fitness plans |
 
 ---
 
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ali-abofouda&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ali-abofouda&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="streak"/>
+  <img src="https://streak-stats.demolab.com?user=ali-abofouda&theme=tokyonight&hide_border=true" alt="streak"/>
 </div>
 
 ---
