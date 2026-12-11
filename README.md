@@ -1,9 +1,9 @@
 <!-- ===== HERO BANNER ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,35:0b1d2e,75:0f3d4c,100:0d9488&height=225&section=header&text=Ali%20Ashraf&fontSize=56&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=AI%20Systems%20%26%20Forward%20Deployed%20Engineer&descAlignY=58&descSize=19" width="100%" alt="Ali Ashraf Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,35:0b1d2e,75:0f3d4c,100:0d9488&height=225&section=header&text=Ali%20Ashraf&fontSize=56&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=AI%20Systems%20%C2%B7%20Forward%20Deployed%20Engineer&descAlignY=58&descSize=19" width="100%" alt="Ali Ashraf Banner"/>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Architecting+Production+Agentic+RAG+%26+Stateful+LangGraph+Systems;Hybrid+Retrieval+%C2%B7+Semantic+Caching+%C2%B7+Red-Teamed+AI+Guardrails;Fine-Tuning+(SFT%2FLoRA)+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+Google+Cloud+Run" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Architecting+Production+Agentic+RAG+%C2%B7+Stateful+LangGraph;Hybrid+Retrieval+%C2%B7+Semantic+Caching+%C2%B7+Red-Teamed+Guardrails;Fine-Tuning+(SFT%2FLoRA)+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+Cloud+Run" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:ali.ashraf.abofouda@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Hire_%2F_Collaborate-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://twitter.com/justAliaAhraf">
     <img src="https://img.shields.io/badge/X-@justAliaAhraf-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
@@ -27,10 +27,10 @@
 
   <!-- ===== TELEMETRY KPI STRIP ===== -->
   <img src="https://img.shields.io/badge/LangSmith_Correctness-100%25-10B981?style=flat-square" alt="100% Correctness"/>
-  <img src="https://img.shields.io/badge/Red_Team_Defense-8%2F8_(100%25)-06B6D4?style=flat-square" alt="8/8 Red Team"/>
+  <img src="https://img.shields.io/badge/Red_Team_Defense-8_of_8_(100%25)-06B6D4?style=flat-square" alt="8 of 8 Red Team"/>
   <img src="https://img.shields.io/badge/ONNX_Semantic_Cache-50--100ms-0EA5E9?style=flat-square" alt="50-100ms Cache"/>
-  <img src="https://img.shields.io/badge/Cloud_Run_Cold_Start-%3C5s-14B8A6?style=flat-square" alt="Cold Start under 5s"/>
-  <img src="https://img.shields.io/badge/Automated_Tests-96%2F96_Passing-10B981?style=flat-square" alt="96 Passing Tests"/>
+  <img src="https://img.shields.io/badge/Cloud_Run_Cold_Start-Under_5s-14B8A6?style=flat-square" alt="Cold Start under 5s"/>
+  <img src="https://img.shields.io/badge/Automated_Tests-96_Passing-10B981?style=flat-square" alt="96 Passing Tests"/>
 </div>
 
 ---
@@ -163,13 +163,13 @@ flowchart LR
   <img src="https://img.shields.io/badge/LiteLLM-1E293B?style=for-the-badge" alt="LiteLLM"/>
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/Groq_LPU-F55036?style=for-the-badge" alt="Groq"/>
-  <img src="https://img.shields.io/badge/Unsloth_%26_TRL-0F766E?style=for-the-badge" alt="Unsloth"/>
-  <img src="https://img.shields.io/badge/LoRA_%2F_QLoRA-6D28D9?style=for-the-badge" alt="LoRA"/>
+  <img src="https://img.shields.io/badge/Unsloth_TRL-0F766E?style=for-the-badge" alt="Unsloth TRL"/>
+  <img src="https://img.shields.io/badge/LoRA_QLoRA-6D28D9?style=for-the-badge" alt="LoRA QLoRA"/>
 </p>
 
 #### Backend, Data &amp; Cloud Infrastructure
 <p>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,ts,nextjs,postgres,mongodb,docker,gcp,git,githubactions" alt="Backend & Cloud"/>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,ts,nextjs,postgres,mongodb,docker,gcp,git,githubactions" alt="Backend and Cloud"/>
 </p>
 
 `Pydantic v2` · `FastEmbed BM25` · `Cross-Encoder Reranking` · `ONNX Runtime` · `Model Armor / Prompt Guard 2` · `Google OAuth 2.0` · `Pytest` · `Streamlit` · `Chainlit`
